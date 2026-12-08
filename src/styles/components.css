@@ -40,7 +40,10 @@
 .skill-head:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 16px; }
 .skill-chevron { flex-shrink: 0; width: 20px; height: 20px; color: var(--accent); transition: transform 0.25s ease; }
 .skill-group.open .skill-chevron { transform: rotate(180deg); }
-.skill-panel { overflow: hidden; }
+.skill-panel { display: grid; grid-template-rows: 0fr; opacity: 0; visibility: hidden; transition: grid-template-rows 0.25s ease, opacity 0.25s ease, visibility 0s linear 0.25s; }
+.skill-group.open .skill-panel { grid-template-rows: 1fr; opacity: 1; visibility: visible; transition: grid-template-rows 0.25s ease, opacity 0.25s ease, visibility 0s; }
+.skill-panel-inner { min-height: 0; overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .skill-panel, .skill-group.open .skill-panel, .skill-chevron { transition: none; } }
 .skill-list { display: grid; gap: 8px var(--space-lg); margin: 0; padding: 0 var(--card-pad) var(--card-pad); list-style: none; }
 @media (min-width: 768px) { .skill-list { grid-template-columns: 1fr 1fr; } }
 .skill-list li { position: relative; padding-left: 18px; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
