@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source not "../../dist";
 :root { --accent: #D2691E; --accent-deep: #A0522D; --accent-light: #F4A460; --accent-soft: #FBF0E8; --ink: #111111; --bg: #ffffff; --text: #1a1a1a; --muted: #555555; --line: #ececec; --on-accent: #ffffff; --display: "Montserrat", "Inter", sans-serif; --zoom: 1; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px; --section-y: var(--space-lg); --card-pad: var(--space-md); --dark-pad: var(--space-xl) var(--space-lg); }
 @media (min-width: 900px) { :root { --section-y: var(--space-xl); --card-pad: var(--space-lg); --dark-pad: var(--space-2xl); } }
 * { box-sizing: border-box; }
