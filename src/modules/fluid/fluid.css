@@ -1,3 +1,0 @@
-.fluid-card { grid-area: fluid; position: relative; height: 220px; cursor: pointer; }
-@media (min-width: 900px) { .fluid-card { height: auto; min-height: 280px; } }
-.fluid-canvas { position: absolute; top: -60%; left: -8%; display: block; width: 116%; height: 160%; pointer-events: none; }
